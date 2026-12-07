@@ -1,6 +1,6 @@
 ## Olá, sou o Maykon Silva
 
-Estudante de Biomedicina na Faculdade Unida de Campinas (FacUnicamps), turno vespertino, em Goiânia-GO, com previsão de formatura para o fim de 2028. Apaixonado por tecnologia, bioinformática e biotecnologia.
+Estudante de Biomedicina na Faculdade Unida de Campinas (FacUnicamps), turno noturno, em Goiânia-GO, com previsão de formatura para o fim de 2028. Apaixonado por tecnologia, bioinformática e biotecnologia.
 
 - 🧬 Biomedicina — interesse em análises clínicas, bioinformática e biotecnologia
 - 🩸 Coleta de Sangue e Interpretação de Exames
